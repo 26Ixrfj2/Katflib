@@ -1,5 +1,4 @@
 # Katflib
-# Media Artwork Catalog & UI Theme
 
 # Media Artwork Catalog & UI Theme
 
